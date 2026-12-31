@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **SOMENTE PARA O HORIZON.** Este pacote de textura é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
 > Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testado neles.
+>
+> **Versão do jogo:** Minecraft **26.4.1**, no Horizon `nightly-2026-12-30-66610a2`.
 
 O pacote de textura [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-rails) v3.8, convertido com o [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 para o
 [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em Rust.
@@ -12,7 +14,7 @@ O pacote de textura [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-r
 ## Instalar
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/rays-3d-rails-horizon/main/RAYs_3D_Rails_v3.8-horizon.zip
+curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/rays-3d-rails-horizon/v1.0.0/RAYs_3D_Rails_v3.8-horizon.zip
 horizon-launcher packs add RAYs_3D_Rails_v3.8-horizon.zip
 ```
 

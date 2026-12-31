@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **FOR HORIZON ONLY.** This resource pack is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
 > Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+>
+> **Game version:** Minecraft **26.4.1**, on Horizon `nightly-2026-12-30-66610a2`.
 
 The [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-rails) resource pack v3.8, converted with [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 for
 [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java Edition.
@@ -12,7 +14,7 @@ The [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-rails) resource p
 ## Install
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/rays-3d-rails-horizon/main/RAYs_3D_Rails_v3.8-horizon.zip
+curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/rays-3d-rails-horizon/v1.0.0/RAYs_3D_Rails_v3.8-horizon.zip
 horizon-launcher packs add RAYs_3D_Rails_v3.8-horizon.zip
 ```
 
