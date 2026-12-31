@@ -2,6 +2,10 @@
 
 [English](README.md)
 
+> [!IMPORTANT]
+> **SOMENTE PARA O HORIZON.** Este pacote de textura é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
+> Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testado neles.
+
 O pacote de textura [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-rails) v3.8, convertido com o [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 para o
 [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em Rust.
 

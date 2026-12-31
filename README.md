@@ -2,6 +2,10 @@
 
 [Português](README.pt-BR.md)
 
+> [!IMPORTANT]
+> **FOR HORIZON ONLY.** This resource pack is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
+> Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+
 The [RAY's 3D Rails](https://modrinth.com/resourcepack/rays-3d-rails) resource pack v3.8, converted with [Horizon Translator](https://github.com/merenotnoonereal/Horizon-Translator) 1.0.10 for
 [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java Edition.
 
